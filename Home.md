@@ -1,0 +1,5 @@
+**gp-omm-conformance** is a conformance corpus for orbital-data parsers crossing the five-digit catalog-number boundary: Alpha-5 TLEs, six- and nine-digit catalog numbers, and the CCSDS OMM formats.
+
+The adapter guide is [docs/ADAPTERS.md](https://github.com/hneogy/gp-omm-conformance/blob/main/docs/ADAPTERS.md); every case, with its sources and known gaps, is listed in [MANIFEST.md](https://github.com/hneogy/gp-omm-conformance/blob/main/MANIFEST.md), with each case's own notes under [fixtures/](https://github.com/hneogy/gp-omm-conformance/tree/main/fixtures). The results by library and the tracker are on [gpconf.neogy.dev](https://gpconf.neogy.dev) ([library results](https://gpconf.neogy.dev/library/), [tracker](https://gpconf.neogy.dev/tracker/)), and questions go to the [issue tracker](https://github.com/hneogy/gp-omm-conformance/issues).
+
+**This wiki holds no documentation of its own and is not versioned, so anything here could be stale; the repository and the site are the sources.**
